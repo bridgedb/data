@@ -34,7 +34,7 @@
     "QCreport" : "https://zenodo.org/records/23950340/files/report_An_Derby_Ensembl_Fungi_62.qc?download=1",
     "date" : "2026-11-04",
     "size" : "35.0 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Black mold"
   }, {
     "species" : "Bacillus subtilis",
@@ -58,7 +58,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Bt_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "160.8 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Cow"
   }, {
     "species" : "Caenorhabditis elegans",
@@ -82,7 +82,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Cf_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "228.5 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Dog"
   }, {
     "species" : "Ciona intestinalis",
@@ -106,7 +106,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Dr_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "275.8 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Zebrafish"
   }, {
     "species" : "Daphnia magna",
@@ -154,7 +154,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Qc_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "166.4 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Horse"
   }, {
     "species" : "Escherichia coli",
@@ -178,7 +178,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Cod_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "188.4 MB",
-    "tested" : null,
+    "tested" : ["PV3.3",null],
     "common" : "Altantic cod"
   }, {
     "species" : "Gallus gallus",
@@ -190,7 +190,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Gg_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "176.9 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Chicken"
   }, {
     "species" : "Gibberella zeae",
@@ -226,7 +226,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Hs_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "913.5 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Human"
   }, {
     "species" : "Hordeum vulgare",
@@ -262,7 +262,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Mm_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "534.1 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Mouse"
   }, {
     "species" : "Mycobacterium tuberculosis",
@@ -334,7 +334,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Pt_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "376.9 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Chimp"
   }, {
     "species" : "Populus trichocarpa",
@@ -370,7 +370,7 @@
     "QCreport" : "https://zenodo.org/records/23103809/files/report_Sc_Derby_Ensembl_115.qc?download=1",
     "date" : "2026-11-04",
     "size" : "38.4 MB",
-    "tested" : [ null, null ],
+    "tested" : [ "PV3.3", null ],
     "common" : "Yeast"
   }, {
     "species" : "Solanum lycopersicum",

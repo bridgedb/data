@@ -86,7 +86,9 @@ lines.each { String line ->
       testedWithStr = ""
       if (file.tested) {
         for (tool in file.tested) {
-          testedWithStr += "<a href=\"${tools[tool].website}\">" + tools[tool].name + "</a> "
+          if (tool != null) {
+            testedWithStr += "<a href=\"${tools[tool].website}\">" + tools[tool].name + "</a> "
+          }
         }
       }
       print "| ${testedWithStr}"
